@@ -1,0 +1,5 @@
+{
+  "name": "Yeongmyeonghoe Portal",
+  "description": "A portal application for the Yeongmyeonghoe club featuring rules, dues status, and member list.",
+  "requestFramePermissions": []
+}
